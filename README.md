@@ -2,7 +2,7 @@
 
 A lightweight Node.js CLI for posting to LinkedIn using the official API v2. No scraping, no cookies, no anti-automation blocks.
 
-Built for use with [OpenClaw](https://github.com/nicepkg/openclaw) and other AI agents that need reliable LinkedIn posting.
+Built for use with [OpenClaw](https://github.com/openclaw/openclaw) and other AI agents that need reliable LinkedIn posting.
 
 ## Features
 
@@ -121,7 +121,7 @@ linkedin-cli provides clear error messages with hints:
 
 ## OpenClaw Integration
 
-linkedin-cli works as an [OpenClaw](https://github.com/nicepkg/openclaw) skill for AI agents that need to post on LinkedIn.
+linkedin-cli works as an [OpenClaw](https://github.com/openclaw/openclaw) skill for AI agents that need to post on LinkedIn.
 
 ### Install the skill
 
