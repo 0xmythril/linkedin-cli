@@ -1,0 +1,37 @@
+{
+  "name": "linkedin-cli",
+  "version": "1.0.0",
+  "description": "A lightweight CLI for posting to LinkedIn using the official API v2.",
+  "type": "module",
+  "bin": {
+    "linkedin-cli": "./bin/linkedin-cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    ".env.example",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "linkedin",
+    "cli",
+    "post",
+    "api-v2",
+    "social-media"
+  ],
+  "author": "0xmythril",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xmythril/linkedin-cli.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "open": "^10.1.0"
+  }
+}
